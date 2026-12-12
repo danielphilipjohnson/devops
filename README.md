@@ -1,22 +1,12 @@
-# devops
+# DevOps Studies: Learning Archive
 
-docker build -t node-app-image .
+Node and Express deployment exercises.
 
-docker run -p 3000:3000 -d --name node-app node-app-image
+## Status
 
-docker run -it node /bin/bash
+Learning archive, kept public as a record of range. Current work is on my profile: senior frontend in fintech, design systems, performance, and AI engineering.
 
-docker logs node-app
+## About the author
 
-docker run -v ${PWD}:/app -p 3000:3000 -d --name node-app node-app-image
-
-docker ps -a
-
-// read only
-sudo docker run -v ${PWD}:/app:ro -p 3000:3000 -d --name node-app node-app-image
-
-docker run -v ${PWD}:/app --env-file ./.env -p 3000:3000 -d --name node-app node-app-image
-
-// combine containers
-docker-compose -f docker-compose.yml -f docker-compose.dev.yml
-// then for prod
+Daniel Philip Johnson, senior frontend engineer moving into AI engineering, based in Truro, Cornwall, UK.
+[GitHub profile](https://github.com/danielphilipjohnson) · [Website](https://danielphilipjohnson.com)
